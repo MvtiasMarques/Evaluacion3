@@ -10,6 +10,6 @@ public class ResourceNotFoundException extends RuntimeException {
     }
     
     public ResourceNotFoundException(String recurso, String campo, Object valor) {
-        super(String.format("%s no encontrado con %s: '%s'", recurso, campo, valor));
+        super("%s no encontrado con %s: '%s'".formatted(recurso, campo, valor));
     }
 }
