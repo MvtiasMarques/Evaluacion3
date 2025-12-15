@@ -1,0 +1,59 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "Gestion Practicas API",
+  "dateExported": "2025-12-14",
+  "version": "1.0",
+  "requests": [
+    {
+      "name": "Crear Estudiante",
+      "method": "POST",
+      "url": "http://localhost:8080/api/estudiantes/practicas",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "estudianteId": 1,
+        "empresaId": 1,
+        "jefeDirectoId": 1,
+        "profesorSupervisorId": 1,
+        "fechaInicio": "2025-01-15",
+        "fechaTermino": "2025-03-15",
+        "descripcionActividades": "Desarrollo de aplicaciones web con Spring Boot",
+        "estado": "EN_PROCESO"
+      }
+    },
+    {
+      "name": "Ver Prácticas (Profesor)",
+      "method": "GET",
+      "url": "http://localhost:8080/api/profesores/practicas"
+    },
+    {
+      "name": "Ver Práctica Específica",
+      "method": "GET",
+      "url": "http://localhost:8080/api/profesores/practicas/1"
+    },
+    {
+      "name": "Actualizar Práctica (Profesor)",
+      "method": "PUT",
+      "url": "http://localhost:8080/api/profesores/practicas/1",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "estudianteId": 1,
+        "empresaId": 1,
+        "jefeDirectoId": 1,
+        "profesorSupervisorId": 1,
+        "fechaInicio": "2025-01-15",
+        "fechaTermino": "2025-04-15",
+        "descripcionActividades": "Desarrollo de aplicaciones web con Spring Boot - Actualizado",
+        "estado": "COMPLETADA"
+      }
+    },
+    {
+      "name": "Eliminar Práctica (Profesor)",
+      "method": "DELETE",
+      "url": "http://localhost:8080/api/profesores/practicas/1"
+    }
+  ]
+}
